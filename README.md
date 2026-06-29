@@ -58,9 +58,16 @@ disguise. I just did not have a name for it in 2012.
 
 The economy is small. The *system* is not. Built and run by one developer:
 
-- **Tick-based game engine.** A long-running daemon (`cron.php`) advances world state over time
-  (resource production, build/research queues, troop movements, missions), with run/pause/stop
-  states coordinated through Memcache.
+- **Lazy, closed-form resource engine.** The naive way to run a city builder is to tick every
+  village every second to add resources. That does not scale. Instead I treated resources as a
+  function of time: store a value at an instant plus the production rate, and compute the real value
+  on demand by integrating the rate over the elapsed time (piecewise-linear, clamped at warehouse
+  capacity, so a saturating integral). A village is only "brought up to par" when an event actually
+  needs it (a building starts, an attack lands, a page loads), and only the part that is needed gets
+  computed, never the whole world every second.
+- **Event-driven game loop.** A long-running daemon (`cron.php`, run/pause/stop states coordinated
+  through Memcache) handles scheduled events (attacks landing, queue completions, troop movements),
+  not per-second recomputation. Real-time concurrent state solved with math instead of brute force.
 - **Persistent multi-world architecture.** Several independent worlds (a1, a2, it1, ...), each with
   its own economy and configurable speed (1x, 3x), sharing a global account/billing database.
 - **A real economy.** Five resources, building and research trees that ran to level 40+, markets,
