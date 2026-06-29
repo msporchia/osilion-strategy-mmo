@@ -1,0 +1,15 @@
+# Smarty compiled/cache output
+**/smarty/cache/*
+**/smarty/templates_c/*
+!**/smarty/cache/.gitkeep
+!**/smarty/templates_c/.gitkeep
+
+# IDE / OS cruft
+.idea/
+.project
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

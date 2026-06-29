@@ -1,0 +1,350 @@
+<?
+$id = 1; 								// Presentazione
+$this->dati[$id]['next'][2] = " ";
+
+$id = 2; 								// Richiedi fattoria livello 1
+$this->dati[$id]['req']['strutture'][5] = 1;
+$this->dati[$id]['ric']['popolazione'] = 100;
+$this->dati[$id]['next'][3] = " ";
+
+$id = 3; 								// Richiedi le prime 6 le miniere livello 1, sblocca menu
+$this->dati[$id]['req']['strutture'][3] = 1;
+$this->dati[$id]['req']['strutture'][30] = 1;
+$this->dati[$id]['req']['strutture'][31] = 1;
+$this->dati[$id]['req']['strutture'][2] = 1;
+$this->dati[$id]['req']['strutture'][20] = 1;
+$this->dati[$id]['req']['strutture'][21] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 100;
+$this->dati[$id]['ric']['risorse']['pietra'] = 100;
+$this->dati[$id]['ric']['risorse']['ferro'] = 100;
+$this->dati[$id]['ric']['risorse']['legno'] = 100;
+$this->dati[$id]['next'][4] = " ";
+
+$id = 4; 								// premio in Diamanti da utilizzare e attivazione pagina plus
+$this->dati[$id]['req']['custom'] = "Cambia nome al tuo villaggio";
+$this->dati[$id]['ric']['gold'] = 20;
+$this->dati[$id]['next'][5] = "Riscuoti i Diamanti che ti sono stati donati.";
+
+$id = 5; 								// utilizzare i Diamanti per migliorare la coda edifici
+$this->dati[$id]['req']['custom'] = "Aggiungi 2 Slot alle Strutture in Coda";
+$this->dati[$id]['ric']['gold'] = 20;
+$this->dati[$id]['next'][6] = "Come premio ti consegno altri Diamanti, mi raccomando fanne buon uso, sono una risorsa molto rara!";
+
+$id = 6; 								// Richiedi le altre 6 miniere livello 1
+$this->dati[$id]['req']['strutture'][1] = 1;
+$this->dati[$id]['req']['strutture'][18] = 1;
+$this->dati[$id]['req']['strutture'][19] = 1;
+$this->dati[$id]['req']['strutture'][4] = 1;
+$this->dati[$id]['req']['strutture'][40] = 1;
+$this->dati[$id]['req']['strutture'][41] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 100;
+$this->dati[$id]['ric']['risorse']['pietra'] = 100;
+$this->dati[$id]['ric']['risorse']['ferro'] = 100;
+$this->dati[$id]['ric']['risorse']['legno'] = 100;
+$this->dati[$id]['next'][7] = "Il Magazzino comincia ad essere troppo piccolo, corri alla prossima missione!";
+
+$id = 7; 								// Richiedi magazzino al 1 (ricompensa edifici in coda anche senza requisiti)
+$this->dati[$id]['req']['strutture'][15] = 1;
+$this->dati[$id]['ric']['custom'] = "Metti in coda edifici senza requisiti";
+$this->dati[$id]['next'][8] = " ";
+
+$id = 8; 								// Richiedi fattoria al 5
+$this->dati[$id]['req']['strutture'][5] = 5;
+$this->dati[$id]['ric']['custom'] = "Abilita tutte le voci del menu di sinistra<br><br>";
+$this->dati[$id]['next'][9] = " ";
+
+$id = 9; 								// Scelta della strategia minatore e raider
+$this->dati[$id]['next'][10] = "<b>Voglio potenziare le miniere e pensare prima di tutto alla difesa.</b><br><br>Questa &egrave; la scelta pi&ugrave; semplice per i giocatori meno esperti.
+<br><br><br>";
+$this->dati[$id]['next'][20] = "<b>Voglio creare un esercito e andare a rubare le risorse dai vicini pi&ugrave; indifesi.</b><br><br>Fai attenzione, ti consiglio di fare questa scelta soltanto se sei un giocatore esperto.";
+
+$id = 10; 								// richiede miniere a 3
+$this->dati[$id]['req']['strutture'][3] = 3;
+$this->dati[$id]['req']['strutture'][30] = 3;
+$this->dati[$id]['req']['strutture'][31] = 3;
+$this->dati[$id]['req']['strutture'][2] = 3;
+$this->dati[$id]['req']['strutture'][20] = 3;
+$this->dati[$id]['req']['strutture'][21] = 3;
+$this->dati[$id]['req']['strutture'][1] = 3;
+$this->dati[$id]['req']['strutture'][18] = 3;
+$this->dati[$id]['req']['strutture'][19] = 3;
+$this->dati[$id]['req']['strutture'][4] = 3;
+$this->dati[$id]['req']['strutture'][40] = 3;
+$this->dati[$id]['req']['strutture'][41] = 3;
+$this->dati[$id]['ric']['risorse']['argilla'] = 800;
+$this->dati[$id]['ric']['risorse']['pietra'] = 800;
+$this->dati[$id]['ric']['risorse']['ferro'] = 800;
+$this->dati[$id]['ric']['risorse']['legno'] = 800;
+$this->dati[$id]['ric']['popolazione'] = 200;
+$this->dati[$id]['next'][11] = " ";
+
+$id = 11; 								// Richiedi strutture
+$this->dati[$id]['req']['strutture'][3] = 4;
+$this->dati[$id]['req']['strutture'][30] = 4;
+$this->dati[$id]['req']['strutture'][31] = 4;
+$this->dati[$id]['req']['strutture'][2] = 4;
+$this->dati[$id]['req']['strutture'][20] = 4;
+$this->dati[$id]['req']['strutture'][21] = 4;
+$this->dati[$id]['req']['strutture'][1] = 4;
+$this->dati[$id]['req']['strutture'][18] = 4;
+$this->dati[$id]['req']['strutture'][19] = 4;
+$this->dati[$id]['req']['strutture'][4] = 4;
+$this->dati[$id]['req']['strutture'][40] = 4;
+$this->dati[$id]['req']['strutture'][41] = 4;
+$this->dati[$id]['req']['strutture'][5] = 6;
+$this->dati[$id]['req']['strutture'][15] = 6;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1000;
+$this->dati[$id]['ric']['risorse']['pietra'] = 1000;
+$this->dati[$id]['ric']['risorse']['ferro'] = 800;
+$this->dati[$id]['ric']['risorse']['legno'] = 1000;
+$this->dati[$id]['ric']['popolazione'] = 200;
+$this->dati[$id]['next'][12] = "Sono soddisfatta del tuo lavoro, complimenti!";
+
+$id = 12; 								// Richiedi laboratorio ricerca livello 1
+$this->dati[$id]['req']['strutture'][3] = 5;
+$this->dati[$id]['req']['strutture'][30] = 5;
+$this->dati[$id]['req']['strutture'][31] = 5;
+$this->dati[$id]['req']['strutture'][2] = 5;
+$this->dati[$id]['req']['strutture'][20] = 5;
+$this->dati[$id]['req']['strutture'][21] = 5;
+$this->dati[$id]['req']['strutture'][1] = 5;
+$this->dati[$id]['req']['strutture'][18] = 5;
+$this->dati[$id]['req']['strutture'][19] = 5;
+$this->dati[$id]['req']['strutture'][4] = 5;
+$this->dati[$id]['req']['strutture'][40] = 5;
+$this->dati[$id]['req']['strutture'][41] = 5;
+$this->dati[$id]['req']['strutture'][16] = 1;
+$this->dati[$id]['req']['strutture'][15] = 8;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1000;
+$this->dati[$id]['ric']['risorse']['pietra'] = 1000;
+$this->dati[$id]['ric']['risorse']['ferro'] = 700;
+$this->dati[$id]['ric']['risorse']['legno'] = 1000;
+$this->dati[$id]['ric']['risorse']['gibli'] = 1000;
+$this->dati[$id]['next'][13] = "Accetta il dono del tuo popolo. Presto queste risorse torneranno utili.";
+
+$id = 13; 								// Richiedi ricerca magia arcana 1
+$this->dati[$id]['req']['strutture'][3] = 6;
+$this->dati[$id]['req']['strutture'][30] = 6;
+$this->dati[$id]['req']['strutture'][31] = 6;
+$this->dati[$id]['req']['strutture'][2] = 6;
+$this->dati[$id]['req']['strutture'][20] = 6;
+$this->dati[$id]['req']['strutture'][21] = 6;
+$this->dati[$id]['req']['strutture'][1] = 6;
+$this->dati[$id]['req']['strutture'][18] = 6;
+$this->dati[$id]['req']['strutture'][19] = 6;
+$this->dati[$id]['req']['strutture'][4] = 6;
+$this->dati[$id]['req']['strutture'][40] = 6;
+$this->dati[$id]['req']['strutture'][41] = 6;
+$this->dati[$id]['req']['strutture'][5] = 9;
+$this->dati[$id]['req']['strutture'][15] = 9;
+$this->dati[$id]['req']['ricerche'][10] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1500;
+$this->dati[$id]['ric']['risorse']['pietra'] = 1100;
+$this->dati[$id]['ric']['risorse']['ferro'] = 600;
+$this->dati[$id]['ric']['risorse']['legno'] = 700;
+$this->dati[$id]['ric']['gold'] = 20;
+$this->dati[$id]['next'][14] = "Ricevi il tuo premio, che comprende anche alcuni Diamanti da spendere nella sezione plus.";
+
+$id = 14; 								// Richiedi castello
+$this->dati[$id]['req']['strutture'][3] = 7;
+$this->dati[$id]['req']['strutture'][30] = 7;
+$this->dati[$id]['req']['strutture'][31] = 7;
+$this->dati[$id]['req']['strutture'][2] = 7;
+$this->dati[$id]['req']['strutture'][20] = 7;
+$this->dati[$id]['req']['strutture'][21] = 7;
+$this->dati[$id]['req']['strutture'][1] = 7;
+$this->dati[$id]['req']['strutture'][18] = 7;
+$this->dati[$id]['req']['strutture'][19] = 7;
+$this->dati[$id]['req']['strutture'][4] = 7;
+$this->dati[$id]['req']['strutture'][40] = 7;
+$this->dati[$id]['req']['strutture'][41] = 7;
+$this->dati[$id]['req']['strutture'][15] = 10;
+$this->dati[$id]['req']['strutture'][11] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 2400;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2400;
+$this->dati[$id]['ric']['risorse']['ferro'] = 1900;
+$this->dati[$id]['ric']['risorse']['legno'] = 1800;
+$this->dati[$id]['ric']['popolazione'] = 400;
+$this->dati[$id]['next'][15] = " ";
+
+$id = 15; 								// Richiedi fabbro
+$this->dati[$id]['req']['strutture'][3] = 8;
+$this->dati[$id]['req']['strutture'][30] = 8;
+$this->dati[$id]['req']['strutture'][31] = 8;
+$this->dati[$id]['req']['strutture'][2] = 8;
+$this->dati[$id]['req']['strutture'][20] = 8;
+$this->dati[$id]['req']['strutture'][21] = 8;
+$this->dati[$id]['req']['strutture'][1] = 8;
+$this->dati[$id]['req']['strutture'][18] = 8;
+$this->dati[$id]['req']['strutture'][19] = 8;
+$this->dati[$id]['req']['strutture'][4] = 8;
+$this->dati[$id]['req']['strutture'][40] = 8;
+$this->dati[$id]['req']['strutture'][41] = 8;
+$this->dati[$id]['req']['strutture'][5] = 11;
+$this->dati[$id]['req']['strutture'][15] = 11;
+$this->dati[$id]['req']['strutture'][6] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 2300;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2300;
+$this->dati[$id]['ric']['risorse']['ferro'] = 1900;
+$this->dati[$id]['ric']['risorse']['legno'] = 2300;
+$this->dati[$id]['ric']['risorse']['gibli'] = 1000;
+$this->dati[$id]['next'][16] = "";
+
+$id = 16; 								// Richiedi ricerca ingegneria 1
+$this->dati[$id]['req']['ricerche'][3] = 1;
+$this->dati[$id]['req']['strutture'][3] = 9;
+$this->dati[$id]['req']['strutture'][30] = 9;
+$this->dati[$id]['req']['strutture'][31] = 9;
+$this->dati[$id]['req']['strutture'][2] = 9;
+$this->dati[$id]['req']['strutture'][20] = 9;
+$this->dati[$id]['req']['strutture'][21] = 9;
+$this->dati[$id]['req']['strutture'][1] = 9;
+$this->dati[$id]['req']['strutture'][18] = 9;
+$this->dati[$id]['req']['strutture'][19] = 9;
+$this->dati[$id]['req']['strutture'][4] = 9;
+$this->dati[$id]['req']['strutture'][40] = 9;
+$this->dati[$id]['req']['strutture'][41] = 9;
+$this->dati[$id]['req']['strutture'][5] = 12;
+$this->dati[$id]['req']['strutture'][15] = 12;
+$this->dati[$id]['ric']['risorse']['argilla'] = 2500;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2400;
+$this->dati[$id]['ric']['risorse']['ferro'] = 2500;
+$this->dati[$id]['ric']['risorse']['legno'] = 2600;
+$this->dati[$id]['ric']['risorse']['gibli'] = 1000;
+$this->dati[$id]['next'][17] = "Prendi il controllo del tuo villaggio.";
+
+$id = 17; 								// Richiedi torri di guardia 10
+$this->dati[$id]['req']['strutture'][3] = 10;
+$this->dati[$id]['req']['strutture'][30] = 10;
+$this->dati[$id]['req']['strutture'][31] = 10;
+$this->dati[$id]['req']['strutture'][2] = 10;
+$this->dati[$id]['req']['strutture'][20] = 10;
+$this->dati[$id]['req']['strutture'][21] = 10;
+$this->dati[$id]['req']['strutture'][1] = 10;
+$this->dati[$id]['req']['strutture'][18] = 10;
+$this->dati[$id]['req']['strutture'][19] = 10;
+$this->dati[$id]['req']['strutture'][4] = 10;
+$this->dati[$id]['req']['strutture'][40] = 10;
+$this->dati[$id]['req']['strutture'][41] = 10;
+$this->dati[$id]['req']['strutture'][5] = 13;
+$this->dati[$id]['req']['strutture'][11] = 2;
+$this->dati[$id]['req']['strutture'][15] = 13;
+$this->dati[$id]['req']['strutture'][8] = 10;
+$this->dati[$id]['ric']['popolazione'] = 300;
+$this->dati[$id]['next'][30] = "Hai svolto tutte le missioni, torna da Cassandra quando avrai bisogno di consiglio.";
+
+
+
+
+$id = 20; 								// Richiedi magazzino 2 e fattoria 6
+$this->dati[$id]['req']['strutture'][5] = 6;
+$this->dati[$id]['req']['strutture'][15] = 2;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1000;
+$this->dati[$id]['ric']['risorse']['pietra'] = 950;
+$this->dati[$id]['ric']['risorse']['ferro'] = 880;
+$this->dati[$id]['ric']['risorse']['legno'] = 990;
+$this->dati[$id]['ric']['popolazione'] = 200;
+$this->dati[$id]['next'][21] = "Accogli la gente che ha scelto di unirsi al nostro popolo ed i loro doni.";
+
+$id = 21; 								// Richiedi magazzino 6 caserma 1
+$this->dati[$id]['req']['strutture'][15] = 6;
+$this->dati[$id]['req']['strutture'][12] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1300;
+$this->dati[$id]['ric']['risorse']['pietra'] = 1230;
+$this->dati[$id]['ric']['risorse']['ferro'] = 990;
+$this->dati[$id]['ric']['risorse']['legno'] = 860;
+$this->dati[$id]['next'][22] = "Accetta la ricompensa e passa alla prossima missione.";
+
+$id = 22; 								// Richiedi fattoria 7 magazzino 8 caserma 2
+$this->dati[$id]['req']['strutture'][5] = 7;
+$this->dati[$id]['req']['strutture'][15] = 8;
+$this->dati[$id]['req']['strutture'][12] = 2;
+$this->dati[$id]['ric']['risorse']['argilla'] = 1700;
+$this->dati[$id]['ric']['risorse']['pietra'] = 1600;
+$this->dati[$id]['ric']['risorse']['ferro'] = 1300;
+$this->dati[$id]['ric']['risorse']['legno'] = 1150;
+$this->dati[$id]['ric']['popolazione'] = 200;
+$this->dati[$id]['next'][23] = " ";
+
+$id = 23; 								// Richiedi lab ricerca 1 magazzino 10 fattoria 8
+$this->dati[$id]['req']['strutture'][15] = 10;
+$this->dati[$id]['req']['strutture'][12] = 3;
+$this->dati[$id]['req']['strutture'][16] = 1;
+$this->dati[$id]['ric']['risorse']['argilla'] = 2500;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2400;
+$this->dati[$id]['ric']['risorse']['ferro'] = 1900;
+$this->dati[$id]['ric']['risorse']['legno'] = 1900;
+$this->dati[$id]['ric']['risorse']['gibli'] = 1000;
+$this->dati[$id]['ric']['popolazione'] = 100;
+$this->dati[$id]['next'][24] = "Altri uomini si sono aggiunti al nostro popolo portando in dono dei ricchi tesori. Dai loro il benvenuto.";
+
+$id = 24; 								// Richiedi 200 Miliziani
+$this->dati[$id]['req']['truppe'][15] = 200;
+$this->dati[$id]['req']['strutture'][5] = 9;
+$this->dati[$id]['req']['strutture'][15] = 11;
+$this->dati[$id]['req']['strutture'][12] = 4;
+$this->dati[$id]['ric']['risorse']['argilla'] = 2800;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2550;
+$this->dati[$id]['ric']['risorse']['ferro'] = 2000;
+$this->dati[$id]['ric']['risorse']['legno'] = 1900;
+$this->dati[$id]['ric']['risorse']['gibli'] = 2000;
+$this->dati[$id]['ric']['popolazione'] = 300;
+$this->dati[$id]['next'][25] = " ";
+
+$id = 25; 								// Richiedi ricerca magia arcana 1 Guaritori 1
+$this->dati[$id]['req']['ricerche'][5] = 1;
+$this->dati[$id]['req']['strutture'][11] = 1;
+$this->dati[$id]['req']['strutture'][15] = 12;
+$this->dati[$id]['req']['strutture'][3] = 3;
+$this->dati[$id]['req']['strutture'][30] = 3;
+$this->dati[$id]['req']['strutture'][31] = 3;
+$this->dati[$id]['req']['strutture'][2] = 3;
+$this->dati[$id]['req']['strutture'][20] = 3;
+$this->dati[$id]['req']['strutture'][21] = 3;
+$this->dati[$id]['req']['strutture'][1] = 3;
+$this->dati[$id]['req']['strutture'][18] = 3;
+$this->dati[$id]['req']['strutture'][19] = 3;
+$this->dati[$id]['req']['strutture'][4] = 3;
+$this->dati[$id]['req']['strutture'][40] = 3;
+$this->dati[$id]['req']['strutture'][41] = 3;
+$this->dati[$id]['ric']['risorse']['argilla'] = 3500;
+$this->dati[$id]['ric']['risorse']['pietra'] = 2900;
+$this->dati[$id]['ric']['risorse']['ferro'] = 1900;
+$this->dati[$id]['ric']['risorse']['legno'] = 1850;
+$this->dati[$id]['ric']['risorse']['gibli'] = 2000;
+$this->dati[$id]['ric']['popolazione'] = 200;
+$this->dati[$id]['ric']['gold'] = 20;
+$this->dati[$id]['next'][26] = " ";
+
+$id = 26; 								// Richiedi
+$this->dati[$id]['req']['strutture'][12] = 5;
+$this->dati[$id]['req']['strutture'][11] = 2;
+$this->dati[$id]['req']['strutture'][5] = 11;
+$this->dati[$id]['req']['ricerche'][5] = 2;
+$this->dati[$id]['req']['strutture'][3] = 5;
+$this->dati[$id]['req']['strutture'][30] = 5;
+$this->dati[$id]['req']['strutture'][31] = 5;
+$this->dati[$id]['req']['strutture'][2] = 5;
+$this->dati[$id]['req']['strutture'][20] = 5;
+$this->dati[$id]['req']['strutture'][21] = 5;
+$this->dati[$id]['req']['strutture'][1] = 5;
+$this->dati[$id]['req']['strutture'][18] = 5;
+$this->dati[$id]['req']['strutture'][19] = 5;
+$this->dati[$id]['req']['strutture'][4] = 5;
+$this->dati[$id]['req']['strutture'][40] = 5;
+$this->dati[$id]['req']['strutture'][41] = 5;
+$this->dati[$id]['next'][27] = " ";
+
+$id = 27; 								// Richiedi
+$this->dati[$id]['req']['ricerche'][4] = 1;
+$this->dati[$id]['next'][30] = "Hai svolto tutte le missioni, torna da Cassandra quando avrai bisogno di consiglio.";
+
+
+
+$id = 30; 								// ottimizza proporziona
+$this->dati[$id]['next'][31] = "";
+
+$id = 31; 								// chiusura
+$this->dati[$id]['ric']['gold'] = 20;
+$this->dati[$id]['next'][0] = "A presto!";
+?>

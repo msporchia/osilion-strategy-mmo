@@ -1,0 +1,47 @@
+RewriteEngine on
+#Options +FollowSymLinks
+
+# Pagine Utili - Tradotte
+RewriteRule ^login.html			            /login.php?mode=login [L,QSA]
+RewriteRule ^logout.html			          /login.php?mode=logout [L,QSA]
+RewriteRule ^register.html			        /register.php [L,QSA]
+RewriteRule ^opzioni.html			          /settings.php [L,QSA]
+RewriteRule ^recovery.html			        /login.php?mode=recovery [L,QSA]
+RewriteRule ^modificaPass.html			    /login.php?mode=modificaPass [L,QSA]
+RewriteRule ^validate.html			        /login.php?mode=validate [L,QSA]
+RewriteRule ^changeEmail.html			      /login.php?mode=changeEmail [L,QSA]
+
+RewriteRule ^settings.html			        /settings.php [L,QSA]
+RewriteRule ^acquista.html			        /gold.php [L,QSA]
+
+# Accesso ai vari Server
+RewriteRule ^server_([^/]+).html 			  /index.php?mode=serv&num=$1 [L,QSA]
+
+# Registrazione ai vari Server
+RewriteRule ^registrati_([^/]+).html 		/registra.php?num=$1 [L,QSA]
+
+# Pagine Admin
+RewriteRule ^([^/]+)/user.html 			    /admin.php?mode=user&num=$1 [L,QSA]
+RewriteRule ^([^/]+)/vill.html 			    /admin.php?mode=vill&num=$1 [L,QSA]
+RewriteRule ^([^/]+)/edifici.html 		  /edifici.php?num=$1 [L,QSA]
+RewriteRule ^([^/]+)/ricerche.html 		  /ricerche.php?num=$1 [L,QSA]
+RewriteRule ^([^/]+)/cron.html 			    /admin.php?mode=cron&num=$1 [L,QSA]
+RewriteRule ^([^/]+)/logs.html 			    /admin.php?mode=logs&num=$1 [L,QSA]
+RewriteRule ^([^/]+)/coupon.html 			  /coupon.php?num=$1 [L,QSA]
+RewriteRule ^([^/]+)/faq.html 			    /faq.php?num=$1 [L,QSA]
+RewriteRule ^([^/]+)/ip.html 			    	/ip.php?num=$1 [L,QSA]
+RewriteRule ^([^/]+)/missioni.html 			/missioni.php?num=$1 [L,QSA]
+
+RewriteRule ^graph.png		              /graph.php?mode=graph [L,QSA]
+RewriteRule ^graph.html		              /graph.php?mode=graph&deb=1 [L,QSA]
+
+# Pagine Statiche
+RewriteRule ^privacy.html	 				      /page.php?name=privacy [L,QSA]
+RewriteRule ^regolamento.html	 					/page.php?name=regolamento [L,QSA]
+RewriteRule ^notelegali.html	 					/page.php?name=notelegali [L,QSA]
+
+# Newsletter
+RewriteRule ^nl/([^/]+).(jpg|gif|png)	  /nl.php?mode=img&url=$1 [L,QSA]
+
+# Ticket
+RewriteRule ^ticket.html	 					    /ticket.php [L,QSA]

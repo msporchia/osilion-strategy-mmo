@@ -1,0 +1,624 @@
+#messaggi
+{
+	width: 704px;
+	height: 643px;
+	margin-left: -8px; 
+	margin-top: -26px;
+	background-image: url('/image/mess/bg.jpg');
+	background-repeat: no-repeat;
+}
+
+#msg_left,#msg_middle,#msg_right { display:inline-block; }
+#msg_col_left,#msg_col_middle,#msg_col_right { float:left; }
+
+#msg_col_left
+{
+	width: 110px;
+	height: 100%;
+	padding-top: 10px;
+	padding-bottom: 30px;
+}
+#msg_col_middle
+{
+	width: 200px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	overflow-y: hidden;
+}
+
+.msg_2col #msg_col_middle
+{
+  width:580px !important;
+}
+.msg_2col
+{
+  background-image: url('/image/mess/bg_2col.jpg') !important;
+}
+#msg_col_right
+{ 
+  width: 360px; 
+  padding: 10px; 
+}
+#msg_col_right.big
+{
+	width: 570px;
+}
+
+#msg_col_right input
+{
+  width:323px;
+}
+
+#msg_col_right textarea
+{
+  width:323px;
+}
+
+.sendText div
+{
+  position: relative; 
+  top: -1px;
+  width:324px;
+  height:19px;
+  background-image:url(/image/mess/similInput.png);
+}
+.sendText input
+{
+  
+  position:relative;
+  padding-top:0px;
+  left:272px;
+  width: 54px !important;
+  height:19px !important;
+  color: white;
+  background-image:url(/image/mess/submit.png);
+}
+.sendText textarea
+{
+  height:80px;
+  width:370px;
+}
+
+.reply div
+{
+  position: relative; 
+  top: -1px;
+  width:370px;
+  height:19px;
+  background-image:url(/image/mess/similInput.png);
+}
+.reply input
+{
+  
+  position:relative;
+  padding-top:0px;
+  left:317px;
+  width: 54px !important;
+  height:19px !important;
+  color: white;
+  background-image:url(/image/mess/submit.png);
+}
+.reply textarea
+{
+  height:80px;
+  width:370px !important;
+}
+
+.mess_new
+{
+  font-weight:bold;
+  color:white;
+}
+
+.msg_unread
+{
+  background-image:url(/image/mess/msg_bg_new.png) !important;
+}
+
+.ico_unread
+{
+  display:none;
+}
+
+.msg_unread > .ico_unread
+{
+  display:block;
+  position:absolute;
+  top:39px;
+  left:2px;
+}
+/* Box Forum */
+#msg_col_left > a
+{
+	width: 93px;
+	background-image: url('/image/mess/box_left.png');
+	height: 36px;
+	color: white;
+	margin-left: 5px;
+	padding-left: 5px;
+	padding-right: 5px;
+	padding-top: 4px;
+	position: relative;
+	font-size: 11px;
+	font-weight: bold;
+	display:block;
+}
+#msg_col_left > a:hover,#msg_col_left > a.active
+{
+	background-position: 0px 39px;
+}
+
+
+/* Numero messaggi */
+#msg_col_left > a > div
+{
+	position: absolute;
+	width: 14px;
+	height: 15px;
+	color: gray;
+	right: 1px;
+	top: 1px;
+	font-size: 10px;
+	text-align:center;
+	background-image: url('/image/mess/msg_num.png');
+}
+#msg_col_left > a > div.newmess
+{
+	color: green;
+	font-weight: bold;
+}
+
+
+/* Topic vari */
+#msg_topic
+{
+	height: 619px;
+	padding-top:8px;
+}
+#msg_topic > a
+{
+	padding-left: 5px;
+	margin-bottom: -9px;
+	display:block;
+}
+#msg_topic > a > div
+{
+	padding-left: 10px;
+	padding-right: 10px;
+	width: 148px;
+	background-image: url('/image/mess/topic_head.png');
+	height: 20px;
+	position: relative;
+	font-size: 11px;
+	color: white;
+}
+#msg_topic > a > div+div
+{
+	background-image: url('/image/mess/topic_body.png');
+	height: auto;
+}
+#msg_topic > a > div+div+div
+{
+	background-image: url('/image/mess/topic_foot.png');
+	height: 11px;
+	position: relative;
+	top: -9px;
+}
+#msg_topic > a.active > div,#msg_topic > div:hover > div
+{
+	background-image: url('/image/mess/topic_head_on.png');
+}
+#msg_topic > a.active > div+div,#msg_topic > div:hover > div+div
+{
+	background-image: url('/image/mess/topic_body_on.png');
+}
+#msg_topic > a.active > div+div+div,#msg_topic > div:hover > div+div+div
+{
+	background-image: url('/image/mess/topic_foot_on.png');
+}
+
+/* Numero nuovi mess nel topic */
+.msg_topic_num
+{
+	position: absolute;
+	right: 1px;
+	top: 1px;
+	font-size: 10px;
+	color: gray;
+	font-weight: bold;
+	text-align:center;
+	width: 14px;
+  height: 15px;
+  background-image: url('/image/mess/msg_num.png');
+}
+.msg_topic_num.newmess
+{
+	color: green;
+}
+
+/* Testo nel blocco topic */
+.msg_topic > div
+{
+	height: 40px;
+	display: inline-block;
+	position: relative !important;
+	width: 148px;
+	left: 0px;
+	top: -7px !important;
+	color: white !important;
+	top: 4px;
+	font-weight: normal !important;
+	height: auto !important;
+}
+.msg_topic > div+div
+{
+	height: 40px;
+	display: inline-block;
+	left: 10px;
+	width: 138px;
+}
+.msg_topic span
+{
+	font-weight: bold;
+	font-size: 12px;
+}
+.msg_topic img
+{
+	height: 30px;
+	width: 30px;
+	float: left;
+}
+
+
+#msgs_container
+{
+  overflow-y: hidden;
+  height: 500px;
+  width:378px;
+  top:-7px;
+  margin-bottom: 10px;
+}
+#msg_col_right .msgs
+{
+	margin-bottom:8px;
+}
+#msg_col_right .reply > textarea 
+{
+	width: 350px;
+	height: 60px;
+}
+.msgs div
+{
+	margin-top: 8px;
+  font-size: 12px;
+  clear:both;
+  background-image:url('/image/mess/msg_bg.png');
+  background-color:#f2eee1;
+  min-height:50px;
+  padding-right:3px;
+  position:relative;
+}
+.msg_av
+{
+  width:50px;
+  height:50px;
+  float:left;
+  padding-right:5px;
+}
+.msgs h3
+{
+	font-weight: bold;
+	font-size: 14px;
+	display:inline;
+	padding:0px;
+}
+.msg_date
+{
+	font-style: italic;
+	color: gray;
+	font-size:11px;
+	display:block;
+	padding-top:5px;
+}
+title
+{
+	display: block;
+	clear: both;
+	font-weight: bold;
+	font-size: 14px;
+}
+.click { cursor: pointer; }
+
+
+.msg_more
+{
+  min-height:5px !important;
+  padding:5px;
+  text-align:center;
+  cursor: url(/image/misc/hand.gif), pointer;
+  font-size:11px !important;
+  font-weight:bold;
+  color:#74592d;
+}
+.msg_more:hover
+{
+  background-image:url('/image/mess/msg_bg2.png');
+}
+
+.msg_delete
+{
+  position:absolute;
+  background-image:url('/image/mess/msg_delete.png');
+  width:14px;
+  height:15px;
+  right:1px;
+  top:1px;
+  display:none;
+}
+
+#msg_topic a:hover .msg_delete
+{
+  display:block !important;
+}
+
+.scroll-track
+{
+ width:20px;
+ background-image: url('/image/mess/track_body.png');
+}
+.scroll-track-top
+{
+ height:26px;
+ width:20px;
+ background-image: url('/image/mess/track_top.png');
+}
+.scroll-track-bot
+{
+ height:22px;
+ width:20px;
+ background-image: url('/image/mess/track_bot.png');
+}
+.scroll-handle{
+ width:8px;
+ cursor:pointer;
+ left: 8px;
+ background-image: url('/image/mess/handle_body.png');
+}
+.scroll-handle-top {
+	width: 8px;
+	height: 15px;
+	left: 8px;
+	background-image: url('/image/mess/handle_top.png');
+}
+.scroll-handle-bot {
+	width: 8px;
+	height: 15px;
+	left: 8px;
+	background-image: url('/image/mess/handle_bot.png');
+}
+
+.blueBox > div
+{
+  background-image:url(/image/mess/blueBox_head.png);
+  background-repeat:no-repeat;
+  height:19px;
+  padding-left: 20px; /* Padding sx per rientrare nei bordi */
+  padding-right: 20px; /* Padding dx per rientrare nei bordi */
+  width: 324px; /* Dimensione Immagine - (PaddingRight+PaddingLeft+QualchePx) */
+  background-position:left top;
+}
+.blueBox > div + div
+{
+  background-image:url(/image/mess/blueBox_body.png);
+  background-repeat:repeat-y;
+  height:auto;
+}
+.blueBox > div + div + div
+{
+  background-image:url(/image/mess/blueBox_foot.png);
+  background-repeat:no-repeat;
+  height:27px;
+}
+
+
+.rep_ut_att
+{
+  clear:both;
+}
+.rep_ut_dif
+{
+  text-align:right;
+}
+.rep_ut_att .rep_av
+{
+  float:left;
+}
+.rep_ut_dif .rep_av
+{
+  float:right;
+}
+
+
+#msg_col_report
+{
+  position:absolute;
+  top:60px;
+  left:0px;
+  width:1000px;
+  height:600px;
+  background-color:white;
+}
+#rep_left,#rep_middle { display:inline-block; }
+#rep_col_left,#rep_col_middle { float:left; }
+#rep_col_left
+{
+  padding-left:10px;
+  width: 230px;
+  height: 100%;
+  padding-top: 10px;
+  padding-bottom: 30px;
+}
+#rep_col_middle
+{
+  width: 760px;
+  padding-top: 10px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  overflow-y: hidden;
+  position:relative;
+}
+
+#rep_att
+{
+  position:relative; 
+  width:700px;
+  height:290px;
+  top:0px;
+  left:10px;
+  background-color:green;
+}
+#rep_dif
+{
+  position:relative;
+  width:700px;
+  height:290px;
+  top:0px;
+  left:10px;
+  background-color:red;
+}
+
+#rep_att > div, #rep_dif > div
+{
+  clar:both;
+  width:500px;
+  position:relative;
+  float:left;
+  text-align: center;  
+}
+#rep_att > div { position:absolute; }
+#rep_att_front { bottom: 0px; left:100px; }
+#rep_att_middle { bottom: 60px; left:150px; }
+#rep_att_back { bottom: 120px; left:200px; }
+
+#rep_dif_front { left:100px; }
+#rep_dif_middle { left:50px; }
+#rep_dif_back { left:0px; }
+
+
+#rep_att > div > div, #rep_dif > div > div
+{
+  display: inline-block;
+  width:60px;
+  height:60px;
+  background-color:blue;
+  border: 1px solid white;
+}
+
+
+#msg_report
+{
+  height: 619px;
+  padding-top:8px;
+  padding-left:8px;
+}
+.box_rep
+{
+  position:relative;
+  padding-top:8px;
+}
+.box_rep > div
+{
+  background-image:url(/image/mess/rep_box_head.png);
+  background-repeat:no-repeat;
+  height:13px;
+  padding-left: 5px; /* Padding sx per rientrare nei bordi */
+  padding-right: 5px; /* Padding dx per rientrare nei bordi */
+  width: 540px; /* Dimensione Immagine - (PaddingRight+PaddingLeft+QualchePx) */
+  background-position:0px 0px;
+}
+.box_rep > div + div
+{
+  background-image:url(/image/mess/rep_box_body.png);
+  background-repeat:no-repeat;
+  background-position:0px 0px;
+  height:auto;
+}
+.box_rep > div + div + div
+{
+  background-image:url(/image/mess/rep_box_foot.png);
+  background-repeat:no-repeat;
+  height:13px;
+}
+.box_rep:hover > div
+{
+  background-image:url(/image/mess/rep_box_head_on.png);
+}
+.box_rep:hover > div+div
+{
+  background-image:url(/image/mess/rep_box_body_on.png);
+}
+.box_rep:hover > div + div + div
+{
+  background-image:url(/image/mess/rep_box_foot.png);
+}
+.tbl_rep
+{
+  cursor: url(/image/misc/hand.gif), pointer;
+}
+.tbl_rep td { padding: 0px; }
+
+.rep_av_ally
+{
+  width:78px;
+  height:17px;
+}
+.rep_winner
+{
+  position:absolute;
+  width:26px;
+  height: 24px;
+  top:10px;
+  left:-2px; 
+  background-image:url(/image/mess/rep_winner.png);
+}
+.rep_maker
+{
+  position:absolute;
+  display:block;
+  width:18px;
+  height: 20px;
+  top:-5px;
+  left:-5px; 
+  background-image:url(/image/mess/rep_maker.png);
+}
+.rep_player_att
+{
+  float:left; 
+  margin:2px;
+  position:relative;
+}
+.rep_player_dif
+{
+  float:right; 
+  margin:2px;
+  position:relative;
+}
+.rep_player_att div,.rep_player_dif div
+{
+  width:78px;
+  height:13px;
+  background-image:url(/image/mess/rep_username.png);
+  color:white;
+  text-align:center;
+  font-size:10px;
+}
+.rep_read
+{
+  display:block;
+  width:42px;
+  height:34px;
+  position:absolute;
+  bottom:12px;
+  background-image:url(/image/mess/rep_read.png);
+  
+}

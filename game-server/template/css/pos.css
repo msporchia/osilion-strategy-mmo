@@ -1,0 +1,191 @@
+#gv_div div {	position:absolute; z-index:100; }
+#gr_div div { width:100px; height:100px; position: absolute; background-image:url(/image/vill/empty.gif); text-align:center; }
+
+/* Mappatura */
+#mvill area {	cursor: url(/image/misc/hand.gif), pointer; }
+#mris area {	cursor: url(/image/misc/hand.gif), pointer; }
+
+.night { z-index: 200 !important; }
+.liv
+{
+	background-image:url(/image/misc/livello.gif) !important;
+	background-repeat:no-repeat;
+	background-position:0px 1px;
+	width:19px !important;
+	height:15px !important;
+	z-index:230 !important;
+	color:white;
+	font-weight:bold;
+	font-size:xx-small;
+	text-align:center;
+}
+.cer
+{
+	background-image:url(/image/misc/cerchietto.gif) !important;
+	width:177px !important;
+	height:87px !important;
+	z-index:210 !important;
+}
+.cers
+{
+	background-image:url(/image/misc/cerchiettosmall.gif) !important;
+	width:97px !important;
+	height:49px !important;
+	z-index:210 !important;
+}
+.cerb
+{
+	background-image:url(/image/misc/cerchiettobig.gif) !important;
+	width: 221px !important;
+	height: 111px !important;
+	z-index:210 !important;
+}
+/* Overall */
+#gv_o { left:0px; top:0px; z-index:250 !important}
+
+/* Edifici */
+#ge_17 { left:70px; top:22px; }
+#ge_16 { left:310px; top:30px; }
+#ge_6 { left:160px; top:230px; }
+#ge_11 { left:260px; top:85px; z-index:220 !important; }
+#ge_15 { left:540px; top:130px; }
+#ge_13 { left:420px; top:280px; }
+#ge_14 { left:290px; top:310px; }
+#ge_12 { left:135px; top:80px; }
+#ge_9 { left:150px; top:380px; }
+
+#gc_17 { left:46px; top:43px; }
+#gc_16 { left:274px; top:48px; }
+#gc_6 { left:130px; top:240px; }
+#gc_11 { left:235px; top:155px; }
+#gc_15 { left:510px; top:149px; }
+#gc_13 { left:388px; top:295px; }
+#gc_14 { left:260px; top:325px; }
+#gc_12 { left:80px; top:78px; }
+#gc_9 { left:14px; top:325px; }
+
+#gl_17 { left:150px; top:90px; }
+#gl_16 { left:400px; top:90px; }
+#gl_6 { left:240px; top:285px; }
+#gl_11 { left:405px; top:210px; }
+#gl_15 { left:625px; top:190px; }
+#gl_13 { left:505px; top:350px; }
+#gl_14 { left:380px; top:380px; }
+#gl_12 { left:230px; top:150px; }
+#gl_9 { left:90px; top:380px; }
+
+/* Aspetti grafici */
+#gv_d_1 { left: 533px; top:0px; z-index:50 !important; } /* Fontana */
+#gv_d_2 { left: 360px; top:10px; z-index:50 !important; } /* Alchimista */
+#gv_d_3 { left: 338px; top:257px; z-index:50 !important; } /* Mercato */
+#gv_d_4 { left: 130px; top:118px; z-index:50 !important; } /* Addestramento */
+#gv_d_5 { left: 493px; top:211px; z-index:50 !important; } /* Fondo Fontana */
+#gv_d_6 { left: 574px; top:241px; z-index:51 !important; } /* Fontana */
+#gv_d_7 { left: 0px; top:261px; z-index:220 !important; } /* Mura */
+#gv_d_7 { left: 0px; top:261px; z-index:220 !important; } /* Mura */
+#gv_d_8 { left: 60px; top:0px; z-index:220 !important; } /* Fossato */
+#gv_d_9 { left:50px; top:10px; z-index:220 !important; } /* Centro ricerca */
+																												   
+#gm_d_19 { left: -19px; top:275px; z-index:200 !important; }
+#gm_d_1 { left: -24px; top:171px; z-index:200 !important; }
+#gm_d_18 { left: 136px; top:240px; z-index:200 !important; }
+
+#gm_d_3 { left: -27px; top:54px; z-index:200 !important; }
+#gm_d_30 { left: 85px; top:48px; z-index:200 !important; }
+#gm_d_31 { left: 184px; top:20px; z-index:200 !important; }
+
+#gm_d_4 { left: 513px; top:37px; z-index:200 !important; }
+#gm_d_40 { left: 293px; top:36px; z-index:200 !important; }
+#gm_d_41 { left: 361px; top:34px; z-index:200 !important; }
+
+#gm_d_2 { left: 408px; top:383px; z-index:200 !important; }
+#gm_d_20 { left: 558px; top:351px; z-index:200 !important; }
+#gm_d_21 { left: 564px; top:309px; z-index:200 !important; }
+
+/* Notte */
+#gv_d_n_1
+{
+	left:0px;
+	top:0px;
+	opacity: 0.65;
+}
+
+/* Edifici notturni */
+#gv_n_1 { left:70px; top:22px; }
+#gv_n_2 { left:300px; top:40px; }
+#gv_n_3 { left:160px; top:230px; }
+#gv_n_4 { left:300px; top:140px; }
+#gv_n_5 { left:540px; top:130px; }
+#gv_n_6 { left:450px; top:300px; }
+#gv_n_7 { left:290px; top:350px; }
+#gv_n_8 { left:150px; top:110px; }
+#gv_n_9 { left:20px; top:280px; }
+#gv_n_10 { left:450px; top:30px; }
+
+#ge_4 { top:20px; left:270px;  }
+#ge_40 { top:40px; left:400px;  }
+#ge_41 { top:30px; left:500px;  }
+#ge_1 { top:150px; left:0px;  }
+#ge_18 { top:230px; left:110px;  }
+#ge_19 { top:250px; left:0px;  }
+#ge_3 { top:0px; left:0px;}
+#ge_30 { top:20px; left:80px; }
+#ge_31 { top:0px; left:180px; }
+#ge_2 { top:320px; left:400px; }
+#ge_20 { top:320px; left:540px; }
+#ge_21 { top:270px; left:580px; }
+#ge_5 { top:130px; left:260px; }
+#ge_8 { top:335px; left:300px; }
+#ge_80 { top:275px; left:65px; }
+#ge_10 { top:340px; left:170px; }
+
+#gc_4 { top:30px; left:320px;  }
+#gc_40 { top:60px; left:410px;  }
+#gc_41 { top:50px; left:490px;  }
+#gc_1 { top:170px; left:-10px;  }
+#gc_18 { top:240px; left:130px;  }
+#gc_19 { top:270px; left:-20px;  }
+#gc_3 { top:50px; left:-20px;}
+#gc_30 { top:50px; left:90px; }
+#gc_31 { top:20px; left:190px; }
+#gc_2 { top:370px; left:415px; }
+#gc_20 { top:340px; left:560px; }
+#gc_21 { top:300px; left:580px; }
+#gc_5 { top:110px; left:240px; }
+#gc_8 { top:350px; left:300px; }
+#gc_10 { top:320px; left:120px; }
+
+/* Posizione livelli */
+#gl_4 { top:45px; left:380px;  }
+#gl_40 { top:70px; left:480px;  }
+#gl_41 { top:70px; left:530px;  }
+#gl_1 { top:180px; left:50px;  }
+#gl_18 { top:245px; left:180px;  }
+#gl_19 { top:280px; left:45px;  }
+#gl_3 { top:60px; left:40px;}
+#gl_30 { top:60px; left:150px; }
+#gl_31 { top:30px; left:250px; }
+#gl_2 { top:390px; left:470px; }
+#gl_20 { top:350px; left:620px; }
+#gl_21 { top:310px; left:630px; }
+#gl_5 { top:150px; left:370px; }
+#gl_8 { top:360px; left:360px; }
+#gl_10 { top:350px; left:220px; }
+
+/* Edifici Alleanza */
+#ga_1 { left:150px; top:380px; }
+#ga_2 { left:540px; top:185px; }
+#ga_3 { left:80px; top:-10px; }
+#ga_4 { left:400px; top:180px; }
+
+/* Posizione livelli Alleanza */
+#gal_1 { left:90px; top:380px; }
+#gal_2 { left:600px; top:270px; }
+#gal_3 { left:90px; top:65px; }
+#gal_4 { left:285px; top:255px; }
+
+/* Posizione cerchi Alleanza */
+#gca_1 { top:325px; left:14px;  }
+#gca_2 { top:200px; left:510px;  }
+#gca_3 { top:10px; left:50px;  }
+#gca_4 { top:80px; left:250px; z-index:250 !important }

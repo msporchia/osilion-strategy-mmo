@@ -1,0 +1,124 @@
+#editor
+{
+	width: 704px;
+	height: 643px;
+	background-image: url('/avatar/editor/bg.jpg');
+	background-repeat: no-repeat;
+}
+#box_sx,#box_dx { float: left; height: 100%; }
+#box_sx
+{
+	width: 325px;
+}
+#box_dx
+{
+	width: 365px;
+	height: 643px;
+	overflow: hidden;
+}
+#avatar
+{
+	width: 325px;
+	height: 391px;
+	position: relative;
+}
+#avatar img
+{
+	width: 325px;
+	height: 391px;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+}
+
+.boxes
+{
+	display: block;
+	clear: both;
+}
+.boxes > div,#itemPack > div
+{
+	width: 67px;
+	height: 67px;
+	margin: 3px;
+	float: left;
+	background-image: url('/avatar/editor/item.png');
+	cursor: pointer;
+	position: relative;
+}
+#itemPack
+{
+  height:150px;
+}
+#itemPack > div > sel, .boxes > div > sel
+{
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	background-image: url('/avatar/editor/selected.png');
+	width: 67px;
+	height: 67px;
+	display: none;
+}
+
+#itemPack > div > coll
+{
+	display: none;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 67px;
+	height: 67px;
+	background-image: url('/avatar/editor/collision.png');
+}
+#itemPack > div > unequip
+{
+  display: none;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  width:16px;
+  height: 17px;
+  background-image: url('/avatar/editor/unequip.png');
+}
+
+#itemPack > div:hover > sel, .boxes > div:hover > sel , #itemPack > div:hover > unequip
+{
+  display: block;
+}
+
+.collision > coll { display: block !important; }
+
+#av_types
+{
+  clear:both;
+  padding-bottom: 20px;
+  height:65px;
+  text-align: center;
+}
+#av_types div 
+{
+  display: inline-block;
+}
+#av_types > div > div
+{
+  display:block;
+  width:31px;
+  float:left;
+  height:63px;
+  background-position: 0px 63px;
+}
+#av_types > div > div:hover
+{
+  background-position: 0px 128px !important;
+}
+#av_types > div >  div.sel
+{
+  background-position: 0px 0px;
+  font-weight:bold;
+}
+
+#av_save
+{
+  margin:0 auto;
+}

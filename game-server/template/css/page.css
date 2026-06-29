@@ -1,0 +1,134 @@
+html,body
+{
+	background-color:#C3BeA3;
+	font-family: verdana;
+	font-size:x-small;
+	color: #5d342a; /* #998b6e; */
+	height:100%;
+	margin:0;
+	padding:0;
+	border:none;
+	margin-bottom: 18px; /* Mostro la barra di scorrimento a sinistra, così evito che continui a comparire/scomparire */
+	text-align:center;
+	background-image:url(/image/header.jpg);
+	background-repeat:no-repeat;
+	background-position:top center;
+	cursor: url(/image/misc/pointer.gif), auto;
+}
+
+/* Bordo alle Immagini */
+img{	border-width: 0px;	border-style: none;}
+table { border:0px;	width:100%; border-collapse:collapse;	}
+table tr td { vertical-align:top; text-align:left; }
+
+/* Link */
+a {	text-decoration: none;	color: #5A4B44;}
+a:hover
+{
+	text-decoration: none;
+	color: #85543d;
+	text-decoration:inherit;
+	cursor: url(/image/misc/hand.gif), pointer;
+}
+
+input[type="button"],input[type="submit"]
+{
+	cursor: url(/image/misc/hand.gif), pointer !important;
+}
+
+#page
+{
+	position: relative;width:1000px; margin: 0 auto;
+}
+
+/*stili generici, su header e footer*/
+#header
+{
+	height: 70px;
+	width:100%;
+}
+
+/*stili specifici per il layout*/
+#left
+{
+	position: absolute;
+	top: 59px;
+	left: 0;
+  width: 100px;
+	width: 110px;
+	width: 100px;
+}
+
+#right
+{
+	position: absolute;
+	top: 70px;
+	right: 0;
+  width:190px;
+	width:200px;
+	width:190px;
+}
+
+#body
+{
+	background-image:url(/image/body.jpg);
+	margin: 0px 112px;
+	min-height: 600px;
+	height: auto !important;
+	height: 600px;
+	padding: 10px;
+	width:676px;
+}
+
+#foot
+{
+	background-image:url(/image/footer.gif);
+	background-repeat:no-repeat;
+	padding-top: 10px;
+	text-align:center;
+	margin-right:75px;
+}
+
+#left
+{
+	text-align:left;
+}
+#left div
+{
+	padding-left: 36px;
+	padding-top: 9px;
+	color:white;
+	font-weight:bold;
+	padding-top: 15px;
+	height: 20px;
+	width: 80px;
+}
+#left div:hover
+{
+	background-position:0 -35px;
+}
+.lris:hover
+{
+	background-position:0 0px !important;
+}
+#left div a
+{
+	color:white;
+}
+#left div p
+{
+	position:absolute;
+	left:5px;
+	width:23px;
+	height:23px;
+	margin-top: -6px;
+	margin-left: 1px;
+}
+
+#r_1 { color:#c2d885 !important; }
+#r_6 { color:#ffdf64 !important; }
+
+#right
+{
+	text-align:left;
+}
