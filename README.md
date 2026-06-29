@@ -46,7 +46,14 @@ answer to that.
   not power. It did not let you win by spending.
 - **A less punishing online curve**, so the person who logged in twice a day could still compete
   with the person glued to the screen.
-- **More sophisticated population growth**, instead of a flat linear curve.
+- **A population curve that refuses a dominant strategy.** I could have made the math simple, but
+  production scaling linearly with population gives a degenerate optimum: max your population and you
+  win without playing. Since population is what you convert into army, keeping it maxed for resources
+  means no army, and dumping it into army starves production. The non-linear curve creates two sweet
+  spots, one for military output and one for resource output, with a middle where you are decent at
+  both. That is a real decision with a cost, not a "press X to win". The simple formula was the wrong
+  game disguised as the obvious one. I paid for it in complexity (that logistic integral above is part
+  of the bill); the player got an actual choice.
 - **A realistic battle resolution** (traps, wall damage by level, losses per unit type), instead of
   a trivial "bigger number wins" calculation.
 
