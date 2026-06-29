@@ -60,11 +60,20 @@ The economy is small. The *system* is not. Built and run by one developer:
 
 - **Lazy, closed-form resource engine.** The naive way to run a city builder is to tick every
   village every second to add resources. That does not scale. Instead I treated resources as a
-  function of time: store a value at an instant plus the production rate, and compute the real value
-  on demand by integrating the rate over the elapsed time (piecewise-linear, clamped at warehouse
-  capacity, so a saturating integral). A village is only "brought up to par" when an event actually
-  needs it (a building starts, an attack lands, a page loads), and only the part that is needed gets
-  computed, never the whole world every second.
+  function of time: store the state at an instant, then compute the real value on demand by
+  integrating production over the elapsed time, clamped at warehouse capacity. A village is only
+  "brought up to par" when an event actually needs it (a building starts, an attack lands, a page
+  loads), and only the part that is needed gets computed, never the whole world every second.
+
+  The non-trivial part is *what* you integrate. Production scales with population, and population is
+  not linear: it follows a logistic curve that speeds up and then slows as it approaches the village
+  cap. So the resources you have at time X, given a snapshot at time Y, are not `production * seconds`.
+  They are the integral of that logistic over the interval, which luckily has a closed form (a
+  logarithmic expression), plus a linear regime below the inflection and a sign term that switches
+  between the two. I derived the formulas by hand; the comments in
+  [`game-server/include/resources.php`](game-server/include/resources.php) are that derivation. The
+  whole point: knowing a village's resources at any instant is a single closed-form evaluation, not a
+  replayed simulation.
 - **Event-driven game loop.** A long-running daemon (`cron.php`, run/pause/stop states coordinated
   through Memcache) handles scheduled events (attacks landing, queue completions, troop movements),
   not per-second recomputation. Real-time concurrent state solved with math instead of brute force.
