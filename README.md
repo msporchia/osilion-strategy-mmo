@@ -5,7 +5,7 @@
 Osilion was a real-time, multiplayer strategy game that ran in 2012-2013, both standalone (on
 osilion.com) and embedded as a Facebook app.
 You grew a village, managed an economy, trained troops, joined alliances, scouted and fought
-other players across persistent worlds. I wrote all of the code; Oscar Celestini did the art and
+other players across persistent worlds. I wrote all of the code; [Oscar Celestini](https://linktr.ee/oscarcelestini) did the art and
 Francesco Cutugno worked on game balancing.
 
 Some of the old players asked me, years later, if I would share the source. So here it is,
